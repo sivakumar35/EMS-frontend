@@ -1,0 +1,7 @@
+/* EMS App Shell overrides */
+.ems-scroll-hidden {
+  scrollbar-width: none;
+}
+.ems-scroll-hidden::-webkit-scrollbar {
+  display: none;
+}

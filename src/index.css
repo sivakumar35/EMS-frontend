@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ems-navy: #0B2447;
+  --color-ems-navy-light: #133463;
+  --color-ems-gold: #F5B700;
+  --color-ems-gold-dark: #D99E00;
+  --font-sans: "Inter", "Noto Sans Telugu", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slideUp 0.22s ease-out forwards;
+}
